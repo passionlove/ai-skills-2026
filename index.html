@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 最热门 AI Skills</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'SimHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+        }
+
+        .slide {
+            background: white;
+            width: 960px;
+            height: 720px;
+            margin: 0 auto 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #667eea, #764ba2, #667eea);
+        }
+
+        .slide-number {
+            position: absolute;
+            bottom: 20px;
+            right: 30px;
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #764ba2;
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 24px;
+            margin-top: 20px;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            margin: 15px 0;
+            border-radius: 12px;
+            border-left: 5px solid #667eea;
+        }
+
+        .skill-name {
+            font-size: 28px;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .skill-desc {
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .skill-meta {
+            font-size: 16px;
+            color: #888;
+        }
+
+        .item {
+            font-size: 24px;
+            color: #444;
+            margin: 15px 0;
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .item::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .case-item {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 12px 0;
+            border-radius: 8px;
+            font-size: 22px;
+            color: #333;
+        }
+
+        .path-item {
+            font-size: 20px;
+            color: #555;
+            margin: 12px 0;
+            padding: 10px;
+            background: #f0f4ff;
+            border-radius: 6px;
+            border-left: 4px solid #764ba2;
+        }
+
+        .cover-title {
+            font-size: 64px;
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .cover-emoji {
+            font-size: 100px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            color: #764ba2;
+            font-weight: bold;
+        }
+
+        .stat-box {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin: 10px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 封面 -->
+    <div class="slide">
+        <div class="cover-emoji">🚀</div>
+        <h1 class="cover-title">2026 最热门 AI Skills</h1>
+        <p class="subtitle">掌握这些技能，决胜 AI 时代</p>
+        <div class="slide-number">1 / 10</div>
+    </div>
+
+    <!-- 目录 -->
+    <div class="slide">
+        <h1>📋 目录</h1>
+        <div class="content">
+            <p class="item" style="font-size: 28px; color: #667eea;">📊 市场趋势概览</p>
+            <p class="item" style="font-size: 28px; color: #667eea;">🔥 八大热门技能</p>
+            <p class="item" style="font-size: 28px; color: #667eea;">💼 行业应用案例</p>
+            <p class="item" style="font-size: 28px; color: #667eea;">🎓 学习路径建议</p>
+        </div>
+        <div class="slide-number">2 / 10</div>
+    </div>
+
+    <!-- 市场趋势 -->
+    <div class="slide">
+        <h1>📊 AI Skills 市场趋势</h1>
+        <div class="content">
+            <div class="stat-box">📈 全球 AI 技能需求增长 <span style="font-size: 28px; font-weight: bold;">+280%</span></div>
+            <div class="stat-box">💼 企业 AI 应用普及率 <span style="font-size: 28px; font-weight: bold;">65%</span></div>
+            <div class="stat-box">🎯 AI 原生人才薪资溢价 <span style="font-size: 28px; font-weight: bold;">+50%</span></div>
+            <p class="item" style="font-size: 22px;">跨领域 AI 复合型人才最抢手</p>
+            <p class="item" style="font-size: 22px;">Prompt Engineering 成为必备技能</p>
+        </div>
+        <div class="slide-number">3 / 10</div>
+    </div>
+
+    <!-- 技能 1-2 -->
+    <div class="slide">
+        <h1>🔥 热门技能详解 (1/4)</h1>
+        <div class="content">
+            <div class="skill-card">
+                <div class="skill-name">🎯 Prompt Engineering</div>
+                <div class="skill-desc">掌握与 AI 高效沟通的艺术，精准引导模型输出</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐⭐ | 年增长: +150% | 趋势: 企业级应用爆发</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">🤖 AI Agent 开发</div>
+                <div class="skill-desc">构建自主智能体，让 AI 执行复杂多步骤任务</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐⭐ | 年增长: +280% | 趋势: 自动化核心技能</div>
+            </div>
+        </div>
+        <div class="slide-number">4 / 10</div>
+    </div>
+
+    <!-- 技能 3-4 -->
+    <div class="slide">
+        <h1>🔥 热门技能详解 (2/4)</h1>
+        <div class="content">
+            <div class="skill-card">
+                <div class="skill-name">📚 RAG 技术栈</div>
+                <div class="skill-desc">检索增强生成，让 AI 拥有实时知识库</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐⭐ | 年增长: +220% | 趋势: 企业知识管理必备</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">🖼️ 多模态 AI</div>
+                <div class="skill-desc">文本、图像、音频、视频的融合处理能力</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐ | 年增长: +180% | 趋势: 内容创作新范式</div>
+            </div>
+        </div>
+        <div class="slide-number">5 / 10</div>
+    </div>
+
+    <!-- 技能 5-6 -->
+    <div class="slide">
+        <h1>🔥 热门技能详解 (3/4)</h1>
+        <div class="content">
+            <div class="skill-card">
+                <div class="skill-name">💻 AI 原生开发</div>
+                <div class="skill-desc">深度集成 AI 能力的应用开发模式</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐ | 年增长: +200% | 趋势: 软件开发新标准</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">⚙️ 微调与模型优化</div>
+                <div class="skill-desc">针对垂直领域的模型调优与部署</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐ | 年增长: +160% | 趋势: 降本增效关键</div>
+            </div>
+        </div>
+        <div class="slide-number">6 / 10</div>
+    </div>
+
+    <!-- 技能 7-8 -->
+    <div class="slide">
+        <h1>🔥 热门技能详解 (4/4)</h1>
+        <div class="content">
+            <div class="skill-card">
+                <div class="skill-name">🛡️ AI 安全与伦理</div>
+                <div class="skill-desc">确保 AI 系统安全、可控、符合伦理</div>
+                <div class="skill-meta">热度: ⭐⭐⭐⭐⭐ | 年增长: +190% | 趋势: 企业部署刚需</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">🚀 低代码 AI 平台</div>
+                <div class="skill-desc">无需编程即可构建 AI 应用的可视化工具</div>
+                <div class="skill-meta">热度: ⭐⭐⭐ | 年增长: +130% | 趋势: AI 民主化</div>
+            </div>
+        </div>
+        <div class="slide-number">7 / 10</div>
+    </div>
+
+    <!-- 行业应用 -->
+    <div class="slide">
+        <h1>💼 行业应用案例</h1>
+        <div class="content">
+            <div class="case-item">🏦 <span class="highlight">金融：</span>智能风控 + RAG 知识库</div>
+            <div class="case-item">🏥 <span class="highlight">医疗：</span>AI 辅助诊断 + 多模态分析</div>
+            <div class="case-item">🛒 <span class="highlight">电商：</span>智能客服 + 个性化推荐</div>
+            <div class="case-item">🏭 <span class="highlight">制造：</span>预测性维护 + 质量检测</div>
+            <div class="case-item">📚 <span class="highlight">教育：</span>AI 导师 + 自适应学习</div>
+            <div class="case-item">🎮 <span class="highlight">游戏：</span>AI NPC + 程序化生成</div>
+        </div>
+        <div class="slide-number">8 / 10</div>
+    </div>
+
+    <!-- 学习路径 -->
+    <div class="slide">
+        <h1>🎓 学习路径建议</h1>
+        <div class="content">
+            <div class="path-item"><strong>📍 阶段 1:</strong> 掌握 Prompt Engineering <span style="color: #667eea;">(1-2 周)</span></div>
+            <div class="path-item"><strong>📍 阶段 2:</strong> 学习 RAG 技术栈 <span style="color: #667eea;">(2-4 周)</span></div>
+            <div class="path-item"><strong>📍 阶段 3:</strong> 深入 AI Agent 开发 <span style="color: #667eea;">(4-8 周)</span></div>
+            <div class="path-item"><strong>📍 阶段 4:</strong> 多模态 AI 实战 <span style="color: #667eea;">(持续)</span></div>
+            <div class="path-item"><strong>📍 阶段 5:</strong> AI 安全与伦理 <span style="color: #667eea;">(并行学习)</span></div>
+            <div class="path-item"><strong>📍 阶段 6:</strong> 垂直领域深耕 <span style="color: #667eea;">(长期)</span></div>
+        </div>
+        <div class="slide-number">9 / 10</div>
+    </div>
+
+    <!-- 结束页 -->
+    <div class="slide">
+        <div class="cover-emoji">🌟</div>
+        <h1 class="cover-title" style="font-size: 52px;">开始你的 AI 技能之旅</h1>
+        <p class="subtitle" style="font-size: 32px; color: #667eea;">掌握 AI，赢得未来</p>
+        <div style="text-align: center; margin-top: 40px; color: #888;">
+            <p>© 2026 AI Skills Report</p>
+        </div>
+        <div class="slide-number">10 / 10</div>
+    </div>
+
+    <script>
+        // 打印功能提示
+        console.log("💡 提示: 使用 Ctrl+P 打印或保存为 PDF");
+    </script>
+</body>
+</html>
